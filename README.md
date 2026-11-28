@@ -2,6 +2,8 @@
 
 An interactive **Python + Streamlit** dashboard that analyses **790+ Indian mutual funds** and ranks the **Top 30** by return, fee and risk, so an investor can shortlist funds quickly using data instead of guesswork.
 
+🔗 **Live demo:** [dileep-mutual-fund-dashboard.streamlit.app](https://dileep-mutual-fund-dashboard.streamlit.app/)
+
 ## 🎯 Problem
 There are hundreds of mutual funds, and it is hard to tell which ones give **good returns, at a low cost, without too much risk**. This project cleans real fund data, scores every fund and shows the results in simple, interactive charts.
 
